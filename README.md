@@ -2,15 +2,12 @@
 
 ![PyPI version](https://img.shields.io/pypi/v/montecarlo.svg)
 
-Python Boilerplate contains all the boilerplate you need to create a Python package.
+This package goes through the MonteCarlo calculation process. 
 
 * [GitHub](https://github.com/montecarlo/montecarlo/) | [PyPI](https://pypi.org/project/montecarlo/) | [Documentation](https://montecarlo.github.io/montecarlo/)
 * Created by [Makena N. Kaiman](https://audrey.feldroy.com/) | GitHub [@makena-kaiman](https://github.com/makena-kaiman) | PyPI [@makena-kaiman](https://pypi.org/user/makena-kaiman/)
 * MIT License
 
-## Features
-
-* TODO
 
 ## Documentation
 
